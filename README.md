@@ -51,7 +51,7 @@ The app talks to one place, the Collector, which routes each signal to the right
 ## Quick start
 
 ```bash
-git clone https://github.com/LondheShubham153/observability-for-devops.git
+git clone https://github.com/jaideep-mahala/observability.git
 cd observability-for-devops
 docker compose up -d --build
 ./scripts/traffic.sh          # 60 seconds of demo traffic
